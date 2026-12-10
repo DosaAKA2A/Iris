@@ -4,9 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Creative Tools — IRIS</title>
+<title>Creative Tools — IRIOS</title>
 <link rel="icon" type="image/svg+xml" href="assets/iris-favicon.svg">
-<meta name="description" content="Laboratorio de imagen de IRIS. Gradientes mesh, óptica, dithering, halftone y ASCII en el navegador. Sin cuenta, sin límites.">
+<meta name="description" content="Laboratorio de imagen de IRIOS. Gradientes mesh, óptica, dithering, halftone y ASCII en el navegador. Sin cuenta, sin límites.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -207,7 +207,7 @@
 <body>
 <div class="app">
   <div class="topbar">
-    <div class="brand"><a href="https://iris.it.com" class="brand-home" title="Volver a IRIS"><img class="brand-logo" src="assets/iris-logo-full.svg" alt="IRIS" /></a><span class="divider"></span><span class="tool">Creative Tools</span></div>
+    <div class="brand"><a href="https://irios.site" class="brand-home" title="Volver a IRIOS"><img class="brand-logo" src="assets/iris-logo.svg" alt="IRIOS" /></a><span class="divider"></span><span class="tool">Creative Tools</span></div>
     <span class="badge-free">Free · No account</span>
     <div class="modesw">
       <button data-mode="effects" class="active">Effects</button>
@@ -240,7 +240,7 @@
 <script>
 "use strict";
 /* ═══════════════════════════════════════════════════════════════
-   Creative Tools · IRIS Studio · V2
+   Creative Tools · IRIOS Studio · V2
    COMPOSE : compositor WebGL (gradiente mesh + blend + óptica + grain + glass)
    REDUCE  : motor Canvas 2D (dither / halftone / ascii / dots / pixel)
    Código original. Técnicas de dominio público. Sin backend, libre de usar.
@@ -278,7 +278,7 @@ const GLASS=['None','Fluted','Ripple','Mosaic'];
 // Cada preset tiene: stops, shape (0=linear,1=radial,2=conic), angle, warp, scale, detail, contrast
 // Esto garantiza que cada preset tenga una personalidad visual distinta, no solo de color.
 const GRAD_PRESETS={
-  'Iris':      {stops:[['#6c5ce7',0],['#a29bfe',.3],['#fd79a8',.6],['#ffe08a',1]], shape:0,angle:19, warp:0.43,scale:1.66,detail:2,contrast:1.14},
+  'Irios':      {stops:[['#6c5ce7',0],['#a29bfe',.3],['#fd79a8',.6],['#ffe08a',1]], shape:0,angle:19, warp:0.43,scale:1.66,detail:2,contrast:1.14},
   'Oil slick': {stops:[['#00c2ff',0],['#7a5cff',.35],['#ff4ecd',.65],['#00ffa3',1]],shape:2,angle:0,  warp:0.15,scale:1.2, detail:1,contrast:1.3},
   'Sunset':    {stops:[['#ff9a3c',0],['#ff5c8a',.5],['#8a4fff',1]],                shape:1,angle:0,  warp:0.55,scale:1.4, detail:3,contrast:1.2},
   'Aurora':    {stops:[['#00ffa3',0],['#00c2ff',.45],['#7a5cff',1]],               shape:0,angle:95, warp:0.72,scale:2.1, detail:5,contrast:0.9},
@@ -1052,7 +1052,7 @@ const FX_DEFS={
       const off=Math.floor(rnd()*s.height*0.3*p.shift/100);
       x.drawImage(s,0,clamp(by-off,0,s.height-bh),s.width,bh,0,by,s.width,bh);}
     return c;}},
- textfx:{name:'Text',cat:'EFFECTS',params:[['size','Size',3,40,1,12,'%'],['x','Pos X',0,100,1,50,'%'],['y','Pos Y',0,100,1,50,'%'],['op','Opacity',0,100,1,100,'%']],colors:[['col','Color','#ffffff']],texts:[['txt','Text','IRIS']],
+ textfx:{name:'Text',cat:'EFFECTS',params:[['size','Size',3,40,1,12,'%'],['x','Pos X',0,100,1,50,'%'],['y','Pos Y',0,100,1,50,'%'],['op','Opacity',0,100,1,100,'%']],colors:[['col','Color','#ffffff']],texts:[['txt','Text','IRIOS']],
   apply:(s,p)=>{const c=fxClone(s);const x=c.getContext('2d');
     x.globalAlpha=p.op/100;x.fillStyle=p.col;
     x.font=`700 ${s.height*p.size/100}px Inter,system-ui,sans-serif`;
@@ -1519,7 +1519,7 @@ const S_DEFAULTS={style:'dither',ditherAlgo:'floyd',colorMode:'mono',levels:4,ce
 document.getElementById('btn-reset-all').addEventListener('click',()=>{
   if(MODE==='compose'){
     Object.assign(G,G_DEFAULTS);
-    const iris=GRAD_PRESETS['Iris'];
+    const iris=GRAD_PRESETS['Irios'];
     G.stops=iris.stops.map(([c,p])=>({c,p}));G.sel=0;
     G.shape=iris.shape;G.angle=iris.angle;G.warp=iris.warp;G.scale=iris.scale;G.detail=iris.detail;G.contrast=iris.contrast;G.animate=false;
     document.getElementById('btn-animate').classList.remove('on');

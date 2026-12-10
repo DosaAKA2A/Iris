@@ -1,5 +1,5 @@
 /* =========================================================
-   IRIS — hoja de estilos
+   IRIOS — hoja de estilos
    Todos los tokens (color, tipografía, espaciado) viven aquí
    como custom properties. Nada de valores hardcodeados sueltos.
    Base visual modelada sobre Mugen (monocroma) + acento propio.
@@ -17,7 +17,7 @@
   --invert-bg:   #ffffff;   /* fondo de superficies claras / CTA */
   --invert-text: #050505;
 
-  /* ---- Acento de Iris (único color; solo CTA/hover/foco) ---- */
+  /* ---- Acento de Irios (único color; solo CTA/hover/foco) ---- */
   --accent:      #6e5bff;   /* violeta-iris — cámbialo aquí y afecta a todo */
   --accent-ink:  #ffffff;   /* texto sobre el acento */
 
@@ -42,7 +42,7 @@
   --gutter: clamp(1.25rem, 4vw, 3rem);
   --nav-h: 56px;
 
-  /* Nav portado de iris.it.com (usa el acento violeta del sitio) */
+  /* Nav portado de irios.site (usa el acento violeta del sitio) */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -694,7 +694,7 @@ body.menu-open { overflow: hidden; }
 .footer__nav a:hover { color: var(--text); }
 
 /* =========================================================
-   NAV / MENÚ — portado de iris.it.com (top bar en hero + overlay)
+   NAV / MENÚ — portado de irios.site (top bar en hero + overlay)
    Top bar absoluto dentro del hero; overlay fijo fuera del wrapper.
    ========================================================= */
 .hz-top {

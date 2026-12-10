@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Web de Iris — estudio premium (dark). Estructura modelada sobre mugenstudio.framer.website, identidad propia.",
+  "description": "Web de Irios — estudio premium (dark). Estructura modelada sobre mugenstudio.framer.website, identidad propia.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

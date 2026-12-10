@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <script>
 /* MOOVIN cuelga de la raíz de su dominio (moovin.live) y también de una
-   carpeta cuando se sirve desde iris.it.com/moovin/. Con <base> las rutas
+   carpeta cuando se sirve desde irios.site/moovin/. Con <base> las rutas
    relativas de esta página valen en los dos sitios y a cualquier profundidad:
    una ruta como /t/<slug> no puede resolver sus archivos contra /t/. Va lo
    primero de todo porque tiene que quedar puesto antes del primer <link>. */
@@ -20,7 +20,7 @@
      completa deja una franja negra a los lados del vídeo. -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="robots" content="noindex" />
-<title>MOOVIN — IRIS Studio</title>
+<title>MOOVIN — IRIOS Studio</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
 <!-- Instalable como aplicación. En Android y en el escritorio basta con el
@@ -36,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Geist+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
 <style>
-/* ============================ Tokens IRIS ============================ */
+/* ============================ Tokens IRIOS ============================ */
 :root{
   --bg:#0b0b0d; --surface:#131317; --panel:#0e0e11;
   --text:#f4f4f6; --muted:rgba(244,244,246,.62); --dim:rgba(244,244,246,.40);
@@ -83,7 +83,7 @@ svg{display:block}
   display:flex; align-items:center; gap:14px; height:52px;
   padding:0 18px; border-bottom:1px solid var(--line); flex:none;
 }
-/* El símbolo y el logotipo son la misma marca, IRIS, y van juntos: llevan a la
+/* El símbolo y el logotipo son la misma marca, IRIOS, y van juntos: llevan a la
    portada del estudio. MOOVIN queda como texto y vuelve a la biblioteca. */
 #top .tag{
   font-family:var(--mono); font-size:11px; font-weight:700;
@@ -1807,9 +1807,9 @@ body.invitado #btn-entrar{display:inline-flex}
   </g><rect x="1295.94" y="0.6" width="929.49" height="1570.66" filter="url(#vhs-grano)" opacity=".16" style="mix-blend-mode:multiply"/></symbol></svg>
 
 <header id="top">
-  <!-- El logo de IRIS se quitó de aquí el 2026-08-27 a pedido de Dosa: en la
+  <!-- El logo de IRIOS se quitó de aquí el 2026-08-27 a pedido de Dosa: en la
        cabecera de MOOVIN manda la marca del producto. Al estudio se sigue
-       llegando por iris.it.com. -->
+       llegando por irios.site. -->
   <button class="tag" id="marca" title="Volver a la biblioteca" aria-label="MOOVIN">
     <svg class="mv-m" viewBox="0 0 220 179.98" aria-hidden="true"><defs><linearGradient id="mvbg1" x1="212.7" y1="95.95" x2="212.7" y2="-79.05" gradientTransform="translate(393.12 95.1) rotate(-180)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#e8e8ee"/><stop offset="1" stop-color="#cfcfd8"/></linearGradient><linearGradient id="mvbg2" x1="281.39" y1="47.91" x2="284.51" y2="-86.12" gradientTransform="translate(393.12 95.1) rotate(-180)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9a9aa6"/><stop offset=".41" stop-color="#b9b9c6"/><stop offset=".98" stop-color="#8a8a96"/></linearGradient><linearGradient id="mvbg3" x1="233.78" y1="-88.6" x2="283.28" y2="-27.85" gradientTransform="translate(393.12 95.1) rotate(-180)" gradientUnits="userSpaceOnUse"><stop offset=".02" stop-color="#3a3a42"/><stop offset=".65" stop-color="#3a3a42" stop-opacity="0"/></linearGradient><linearGradient id="mvbg4" x1="329.17" y1="-102.97" x2="279.67" y2="-24.72" gradientTransform="translate(393.12 95.1) rotate(-180)" gradientUnits="userSpaceOnUse"><stop offset=".02" stop-color="#3a3a42"/><stop offset=".65" stop-color="#3a3a42" stop-opacity="0"/></linearGradient><linearGradient id="mvbg5" x1="353.99" y1="-80.1" x2="352.99" y2="94.9" gradientTransform="translate(393.12 95.1) rotate(-180)" gradientUnits="userSpaceOnUse"><stop offset=".03" stop-color="#cfcfd8"/><stop offset=".51" stop-color="#ffffff"/><stop offset="1" stop-color="#e8e8ee"/></linearGradient></defs><g transform="translate(0,179.98) scale(1,-1)"><path fill="url(#mvbg1)" d="M140.84,164.58c14.05-.94,25.16-12.64,25.16-26.93V27c0-14.91,12.09-27,27-27s27,12.09,27,27v107.76c0,19.7-12.6,36.99-31.36,43.03-17.33,5.57-36,.27-47.8-13.21Z"/><path fill="url(#mvbg2)" d="M54,137.65v-32.57l18.59-28.55c.22-.34.45-.68.69-1.01,8.47-11.8,22.2-18.84,36.72-18.84s28.25,7.04,36.72,18.84c.24.33.47.67.69,1.01l18.59,28.55v32.57c0,14.29-11.11,25.99-25.16,26.93-.97-1.1-1.89-2.26-2.76-3.47-.23-.33-.46-.66-.68-1l-27.4-42.07-27.4,42.07c-.22.34-.45.67-.68,1-.87,1.21-1.79,2.37-2.76,3.47-6.73-.44-12.77-3.36-17.25-7.84-4.89-4.89-7.91-11.63-7.91-19.09Z"/><path fill="url(#mvbg3)" d="M54,137.65v-32.57l18.59-28.55c.22-.34.45-.68.69-1.01,8.47-11.8,22.2-18.84,36.72-18.84s28.25,7.04,36.72,18.84c.24.33.47.67.69,1.01l18.59,28.55v32.57c0,14.29-11.11,25.99-25.16,26.93-.97-1.1-1.89-2.26-2.76-3.47-.23-.33-.46-.66-.68-1l-27.4-42.07-27.4,42.07c-.22.34-.45.67-.68,1-.87,1.21-1.79,2.37-2.76,3.47-6.73-.44-12.77-3.36-17.25-7.84-4.89-4.89-7.91-11.63-7.91-19.09Z"/><path fill="url(#mvbg4)" d="M54,137.65v-32.57l18.59-28.55c.22-.34.45-.68.69-1.01,8.47-11.8,22.2-18.84,36.72-18.84s28.25,7.04,36.72,18.84c.24.33.47.67.69,1.01l18.59,28.55v32.57c0,14.29-11.11,25.99-25.16,26.93-.97-1.1-1.89-2.26-2.76-3.47-.23-.33-.46-.66-.68-1l-27.4-42.07-27.4,42.07c-.22.34-.45.67-.68,1-.87,1.21-1.79,2.37-2.76,3.47-6.73-.44-12.77-3.36-17.25-7.84-4.89-4.89-7.91-11.63-7.91-19.09Z"/><path fill="url(#mvbg5)" d="M0,134.76V27C0,12.09,12.09,0,27,0s27,12.09,27,27v110.65c0,7.46,3.02,14.2,7.91,19.09,4.48,4.48,10.52,7.4,17.25,7.84-11.8,13.48-30.47,18.78-47.8,13.21C12.6,171.75,0,154.46,0,134.76Z"/></g></svg>
     <svg class="mv-palabra" viewBox="0 0 816.44 139.16" aria-hidden="true"><path fill="currentColor" d="M255.76,7.27c-36.42,0-65.94,29.53-65.94,65.95s29.52,65.94,65.94,65.94,65.95-29.52,65.95-65.94S292.18,7.27,255.76,7.27ZM255.76,112.74c-21.83,0-39.52-17.69-39.52-39.52s17.69-39.52,39.52-39.52,39.52,17.69,39.52,39.52-17.69,39.52-39.52,39.52Z"/><path fill="currentColor" d="M399.87,7.27c-36.42,0-65.94,29.53-65.94,65.95s29.52,65.94,65.94,65.94,65.95-29.52,65.95-65.94S436.29,7.27,399.87,7.27ZM399.87,112.74c-21.83,0-39.52-17.69-39.52-39.52s17.69-39.52,39.52-39.52,39.52,17.69,39.52,39.52-17.69,39.52-39.52,39.52Z"/><path fill="currentColor" d="M177.6,59.04v80.12h-26.23V59.07c0-6.61-2.68-12.59-7.01-16.93-4.33-4.33-10.32-7.01-16.93-7.01-13.22,0-23.93,10.7-23.95,23.91v80.12h-29.36V59.07c0-6.61-2.68-12.59-7.01-16.93-4.34-4.33-10.32-7.01-16.94-7.01-13.22,0-23.94,10.72-23.94,23.94v80.09H0V59.04C0,30.95,22.77,8.18,50.86,8.18h1.76c14.35,0,27.31,5.94,36.55,15.5,9.24-9.56,22.2-15.5,36.55-15.5h1.02c28.09,0,50.86,22.77,50.86,50.86Z"/><g><rect fill="currentColor" x="641.77" y="35.5" width="30.22" height="103.21"/><rect fill="currentColor" x="641.77" width="30.22" height="23.94"/></g><path fill="currentColor" d="M816.44,74.65v64.34h-27.14v-65.52c0-21.44-17.38-38.81-38.81-38.81s-38.81,17.37-38.81,38.81v65.52h-27.14v-64.34c0-36.42,29.53-65.95,65.95-65.95s65.95,29.53,65.95,65.95Z"/><path fill="currentColor" d="M487.85,73.04V8.7h27.14v65.52c0,21.44,17.38,38.81,38.81,38.81s38.81-17.37,38.81-38.81V8.7h27.14v64.34c0,36.42-29.53,65.95-65.95,65.95s-65.95-29.53-65.95-65.95Z"/></svg>
@@ -1901,7 +1901,7 @@ body.invitado #btn-entrar{display:inline-flex}
              razón para señalarle dónde está la puerta de administración.
              Se sigue llegando escribiendo /moovin/admin.html. -->
         <div class="lib-pie">
-          <span>IRIS Studio</span>
+          <span>IRIOS Studio</span>
         </div>
         <input id="in-file" type="file" accept="video/*,audio/*,.mkv,.m4a,.srt,.vtt" multiple hidden />
         <input id="in-subs" type="file" accept=".srt,.vtt" hidden />
@@ -2250,7 +2250,7 @@ body.invitado #btn-entrar{display:inline-flex}
 </main>
 
 <script>
-/* MOOVIN — el reproductor de películas de IRIS Studio, con Watch Party integrado.
+/* MOOVIN — el reproductor de películas de IRIOS Studio, con Watch Party integrado.
    Habla el MISMO protocolo que el addon Watch Party de Naviris contra el relay
    naviris-party (join / ev / beat / chat): una sala creada aquí y una creada
    desde el addon son intercambiables. Anfitrión-autoritativo: late cada 2 s
@@ -5924,7 +5924,7 @@ function pintaDorso(box, t) {
   sin.textContent = sinopsisDe(t) || 'Sin sinopsis.';
   const mar = document.createElement('div'); mar.className = 'cn-marca';
   const mb = document.createElement('b'); mb.textContent = 'MOOVIN';
-  const mi = document.createElement('i'); mi.textContent = 'IRIS Studio';
+  const mi = document.createElement('i'); mi.textContent = 'IRIOS Studio';
   mar.append(mb, mi);
   box.append(tit, meta, rej, sin, mar);
 }

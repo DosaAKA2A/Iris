@@ -1,4 +1,4 @@
-// IRIS — JS de la web
+// IRIOS — JS de la web
 // FASE 4 · capa 1: ScrollSmoother (scroll suave). Las siguientes capas
 // (reveals SplitText, media/parallax, hover, contadores) se añaden encima.
 
@@ -171,7 +171,7 @@ if (clocks.length) {
     hour: '2-digit',
     minute: '2-digit',
     hour12: false,
-    // TODO Iris: fija la zona horaria del estudio (ej. 'Europe/Madrid')
+    // TODO Irios: fija la zona horaria del estudio (ej. 'Europe/Madrid')
     timeZone: 'Europe/Madrid',
   })
   const tick = () => { const t = fmt.format(new Date()); clocks.forEach(el => { el.textContent = t }) }
@@ -183,9 +183,9 @@ if (clocks.length) {
 const yearEl = document.getElementById('year')
 if (yearEl) yearEl.textContent = new Date().getFullYear()
 
-/* ---- Formulario de consultas → backoffice de IRIS ----
+/* ---- Formulario de consultas → backoffice de IRIOS ----
    POST JSON { nombre, email, asunto, mensaje } al Worker de Cloudflare (el mismo
-   backoffice que usa iris.it.com). Honeypot anti-bots + estados de UI. */
+   backoffice que usa irios.site). Honeypot anti-bots + estados de UI. */
 const contactForm = document.getElementById('contact-form')
 if (contactForm) {
   const ENDPOINT = 'https://iris-backoffice.studio-iris2026.workers.dev/contact'
@@ -206,7 +206,7 @@ if (contactForm) {
     const payload = {
       nombre: document.getElementById('cf-name').value.trim(),
       email: document.getElementById('cf-email').value.trim(),
-      asunto: 'Consulta desde la web (IRIS)',
+      asunto: 'Consulta desde la web (IRIOS)',
       mensaje: document.getElementById('cf-msg').value.trim(),
     }
 
@@ -222,14 +222,14 @@ if (contactForm) {
       setStatus('Mensaje enviado ✓ Te respondemos en menos de 24 h.', 'ok')
       contactForm.reset()
     } catch (err) {
-      setStatus('No se pudo enviar. Escríbenos a contacto@iris.it.com', 'err')
+      setStatus('No se pudo enviar. Escríbenos a contacto@irios.site', 'err')
     } finally {
       btn.disabled = false
     }
   })
 }
 
-/* ---- Menú overlay (portado de iris.it.com) ----
+/* ---- Menú overlay (portado de irios.site) ----
    El botón MENU (top bar del hero) llama a toggleHnMenu() vía onclick, por eso
    la función se expone en window. Reveal escalonado de los links con --d. */
 {

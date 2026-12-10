@@ -1,6 +1,6 @@
-# IDEAS — Cuaderno de proyectos · IRIS Studio
+# IDEAS — Cuaderno de proyectos · IRIOS Studio
 
-> Cuaderno de proyectos e ideas de Dosa / IRIS Studio.
+> Cuaderno de proyectos e ideas de Dosa / IRIOS Studio.
 > Objetivo: no perder ideas entre el móvil y el PC, y arrancar cada proyecto con el alcance claro.
 >
 > **Enfoque de portafolio:** _AI-native builder_ — concibo, decido la arquitectura, integro
@@ -105,7 +105,7 @@ App **móvil nativa**: apuntas la cámara a un recibo, documento o tarjeta y lo 
 
 ## Explorando (aún sin comprometer)
 
-- **Hub de IRIS Studio** — landing que presenta Naviris, GRIEF, ZakiWorld, EDERUS, etc. como
+- **Hub de IRIOS Studio** — landing que presenta Naviris, GRIEF, ZakiWorld, EDERUS, etc. como
   un estudio coherente. Casos de estudio con registro de decisiones, demos en vivo + vídeos
   cortos de las apps de escritorio, y un deep-dive de Naviris. Es el proyecto que más rinde
   por esfuerzo dado lo que ya está construido, y juega a la fuerza (landings con marca).

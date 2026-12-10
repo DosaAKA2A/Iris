@@ -48,7 +48,7 @@ Write-Host "Tizen Studio: $raiz"
 # anterior es la clase de fallo que solo se ve en la tele y cuesta media hora.
 #
 # Lo que entra es SOLO el arranque. La interfaz se la baja el propio arranque de
-# iris.it.com cada vez que se abre la aplicacion, que es lo que permite que un
+# irios.site cada vez que se abre la aplicacion, que es lo que permite que un
 # push llegue a la tele sin reinstalar.
 if (Test-Path $build) { Remove-Item $build -Recurse -Force }
 New-Item -ItemType Directory -Path $build | Out-Null

@@ -2,7 +2,7 @@
    MOOVIN para televisor — arranque
    ----------------------------------------------------------------------------
    Este es el unico archivo que vive DENTRO de la aplicacion instalada. Su
-   trabajo es traerse la interfaz de iris.it.com en cada arranque y montarla
+   trabajo es traerse la interfaz de irios.site en cada arranque y montarla
    aqui, de modo que un push al repositorio llegue a la tele sin volver a
    instalar nada.
 
@@ -25,8 +25,8 @@
 (() => {
   'use strict';
 
-  var ORIGEN = 'https://iris.it.com/moovin/';
-  var BASE = 'https://iris.it.com/moovin/';
+  var ORIGEN = 'https://irios.site/moovin/';
+  var BASE = 'https://irios.site/moovin/';
   var COPIA = 'moovinCopiaInterfaz';
   var COPIA_CSS = 'moovinCopiaCss';
   var COPIA_JS = 'moovinCopiaJs';
@@ -63,7 +63,7 @@
      que hay que reescribirlas a mano. */
   function preparar(html) {
     html = html.replace(/<head([^>]*)>/i, '<head$1><base href="' + BASE + '">');
-    html = html.replace(/(href|src)="\/(?!\/)/gi, '$1="https://iris.it.com/');
+    html = html.replace(/(href|src)="\/(?!\/)/gi, '$1="https://irios.site/');
     return html;
   }
 

@@ -1,6 +1,6 @@
 # QUIEBRA — documento de diseño
 
-Juego web multijugador para 2–4 personas, de IRIS Studio. Lema: **"Arruina a tus amigos."**
+Juego web multijugador para 2–4 personas, de IRIOS Studio. Lema: **"Arruina a tus amigos."**
 
 Referencia de partida: Monopoly. Qué lo lleva más allá: minijuegos simultáneos para todos
 los jugadores (estilo party/friend-slop), cartas de sabotaje dirigidas, personajes con
@@ -155,7 +155,7 @@ Tipografías: Archivo Black, Inter y Geist Mono (Google Fonts).
 
 ## Arquitectura
 
-- **Frontend**: estático en `iris.it.com/quiebra/` (este repo, GitHub Pages). Vanilla JS
+- **Frontend**: estático en `irios.site/quiebra/` (este repo, GitHub Pages). Vanilla JS
   con módulos ES, sin build. La definición del tablero/cartas vive en `shared/data.js`,
   importada por cliente Y servidor (una sola fuente de verdad).
 - **Backend**: Cloudflare Worker `quiebra` con un Durable Object (SQLite, plan gratuito)

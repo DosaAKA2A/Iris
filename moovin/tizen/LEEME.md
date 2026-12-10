@@ -73,7 +73,7 @@ quiere el paquete, se llama sin `-Ip`.
 
 **Un push a `main` llega a la tele sin reinstalar nada.** El paquete no lleva la
 interfaz dentro: lleva `arranque.js`, que en cada apertura se descarga
-`iris.it.com/moovin/index.html` y lo monta en su propio documento. La siguiente
+`irios.site/moovin/index.html` y lo monta en su propio documento. La siguiente
 vez que se abre la aplicación, ya es la versión nueva.
 
 Solo hay que volver a ejecutar `empaquetar.ps1` si se toca `arranque.js` o
@@ -103,7 +103,7 @@ Certificate Manager y volviendo a instalar; no se pierde nada.
 desactiva. Si `sdb connect` deja de funcionar de un día para otro, lo primero es
 volver al paso 2.
 
-**Nada de esto afecta a la web.** `iris.it.com/moovin` sigue funcionando igual
+**Nada de esto afecta a la web.** `irios.site/moovin` sigue funcionando igual
 en el navegador de la tele, en el móvil y en el escritorio; esto solo añade la
 aplicación instalada.
 
@@ -114,8 +114,8 @@ aplicación instalada.
 La interfaz de 10 pies y la navegación con mando se pueden ver en el PC:
 
 ```
-https://iris.it.com/moovin/?tv=1     entra en modo televisor
-https://iris.it.com/moovin/?tv=0     vuelve al normal
+https://irios.site/moovin/?tv=1     entra en modo televisor
+https://irios.site/moovin/?tv=0     vuelve al normal
 ```
 
 Queda recordado entre recargas. Con el modo puesto, las flechas del teclado

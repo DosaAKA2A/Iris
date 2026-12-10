@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IRIS — Vemos el resultado</title>
-  <meta name="description" content="Iris — estudio de diseño. Vemos el resultado." />
+  <title>IRIOS — Vemos el resultado</title>
+  <meta name="description" content="Irios — estudio de diseño. Vemos el resultado." />
   <link rel="icon" href="./assets/iris-favicon.svg" type="image/svg+xml" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -129,7 +129,7 @@
     /* Avatares con foto real en el rating (mismo tamaño/solape que el monograma) */
     .rating__avatars img{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--bg);margin-left:-8px;object-fit:cover;display:block}
     .rating__avatars img:first-child{margin-left:0}
-    /* Cartilla Corlima Tools: panel de acento IRIS con isotipo + badge PRIVADO */
+    /* Cartilla Corlima Tools: panel de acento IRIOS con isotipo + badge PRIVADO */
     .case__media--corlima{position:relative;display:grid;place-items:center;overflow:hidden;background:#0d0d10}
     /* velo para que el isotipo y la etiqueta se lean sobre la foto */
     .case__media--corlima::after{content:"";position:absolute;inset:0;z-index:1;
@@ -222,7 +222,6 @@
     /* Cartilla del CV: cristal, para que el vídeo se vea por detrás */
     .hq-cv{position:absolute;z-index:2;right:14px;bottom:14px;width:min(330px,calc(100% - 28px));background:rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);border-radius:var(--r-caja);overflow:hidden}
     .hq-cv-foto{position:relative;aspect-ratio:4/3;display:grid;place-items:center;border-bottom:1px solid rgba(255,255,255,.16)}
-    .hq-cv-tag{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
     .hq-cv-disp{position:absolute;left:12px;top:12px;display:flex;align-items:center;gap:8px;white-space:nowrap;color:#e3e3e3;background:rgba(5,5,5,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--hq-linea);border-radius:999px;padding:7px 13px}
     .hq-cv-disp i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);flex:none}
     .hq-cv-datos{padding:16px}
@@ -264,7 +263,7 @@
 </head>
 <body>
 
-  <!-- ===================== MENÚ OVERLAY (portado de iris.it.com) =====================
+  <!-- ===================== MENÚ OVERLAY (portado de irios.site) =====================
        Va FUERA de #smooth-wrapper porque es position:fixed. Lo abre el botón MENU
        de la top bar del hero (toggleHnMenu → body.hn-open). -->
   <div class="hn-overlay" id="hnOverlay" aria-hidden="true">
@@ -281,8 +280,8 @@
           <a href="#contacto">Contacto</a>
         </nav>
         <div class="hn-author">
-          <div class="hn-author-photo"><img src="./assets/iris-favicon.svg" alt="IRIS" /></div>
-          <div class="hn-author-name"><span class="sq" aria-hidden="true"></span>IRIS STUDIO</div>
+          <div class="hn-author-photo"><img src="./assets/iris-favicon.svg" alt="IRIOS" /></div>
+          <div class="hn-author-name"><span class="sq" aria-hidden="true"></span>IRIOS STUDIO</div>
           <div class="hn-author-role">DISEÑO &amp; AUTOMATIZACIÓN — MADRID</div>
           <div class="hn-author-socials">
             <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
@@ -293,8 +292,8 @@
         </div>
       </div>
       <div class="hn-panel-right">
-        <a class="hn-feature" href="https://iris.it.com/spacio/spacio2.html" target="_blank" rel="noopener"><img class="hn-feature-media" src="./assets/spacio-card.jpg?v=20260819b" alt="" style="object-fit:cover" loading="lazy" decoding="async"><span>SPACIO²</span></a>
-        <a class="hn-feature" href="https://iris.it.com/portafolio/" target="_blank" rel="noopener"><img class="hn-feature-media" src="./assets/naviris-case.webp" alt="" style="object-fit:cover" loading="lazy" decoding="async"><span>PORTAFOLIO</span></a>
+        <a class="hn-feature" href="https://irios.site/spacio/spacio2.html" target="_blank" rel="noopener"><img class="hn-feature-media" src="./assets/spacio-card.jpg?v=20260819b" alt="" style="object-fit:cover" loading="lazy" decoding="async"><span>SPACIO²</span></a>
+        <a class="hn-feature" href="https://irios.site/portafolio/" target="_blank" rel="noopener"><img class="hn-feature-media" src="./assets/naviris-case.webp" alt="" style="object-fit:cover" loading="lazy" decoding="async"><span>PORTAFOLIO</span></a>
       </div>
     </div>
   </div>
@@ -329,7 +328,7 @@
             <span class="hn-menu-label" data-open="MENU" data-close="CERRAR">MENU</span>
           </button>
           <span class="hz-top-sep" aria-hidden="true"></span>
-          <a class="hz-wordmark hz-wordmark--logo" href="#inicio"><img src="./assets/iris-logo.svg" alt="IRIS" /></a>
+          <a class="hz-wordmark hz-wordmark--logo" href="#inicio"><img src="./assets/iris-logo.svg" alt="IRIOS" /></a>
         </div>
         <div class="hz-time" aria-hidden="true"><b id="hzTimeVal">--:--</b>&ensp;HORA&nbsp;LOCAL</div>
       </header>
@@ -362,27 +361,26 @@
     <div class="hq-video">
       <a class="hz-cta" href="#contacto">
         <span class="hz-cta-logo" aria-hidden="true"><img src="./assets/iris-favicon.svg" alt="" /></span>
-        <span class="hz-cta-txt">EMPEZAR&nbsp;PROYECTO&ensp;<em>/IRIS</em></span>
+        <span class="hz-cta-txt">EMPEZAR&nbsp;PROYECTO&ensp;<em>/IRIOS</em></span>
         <span class="hz-cta-arrow" aria-hidden="true">→</span>
       </a>
 
       <div class="hq-cv">
         <div class="hq-cv-foto">
-          <span class="hq-cv-tag">Foto 4:3 → /assets</span>
           <p class="hq-cv-disp label"><i></i> Disponible para proyectos</p>
         </div>
         <div class="hq-cv-datos">
           <p class="hq-cv-nombre">Eduardo Enrico</p>
           <p class="hq-cv-rol">Diseño, marketing y dirección creativa</p>
           <p class="hq-cv-precio">Proyectos <b>a medida</b></p>
-          <a class="hq-cv-btn" href="https://iris.it.com/cv/" target="_blank" rel="noopener">Ver mi CV<span class="hq-cv-aro hq-cv-aro--der" aria-hidden="true">↗</span><span class="hq-cv-aro hq-cv-aro--izq" aria-hidden="true">↗</span></a>
+          <a class="hq-cv-btn" href="https://irios.site/cv/" target="_blank" rel="noopener">Ver mi CV<span class="hq-cv-aro hq-cv-aro--der" aria-hidden="true">↗</span><span class="hq-cv-aro hq-cv-aro--izq" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ===================== PROYECTOS (sticky-swap, como el Services de Mugen) ===================== -->
-  <!-- Proyectos reales de IRIS. La imagen fija cambia al hacer scroll (JS: ScrollTrigger + sticky). -->
+  <!-- Proyectos reales de IRIOS. La imagen fija cambia al hacer scroll (JS: ScrollTrigger + sticky). -->
   <section class="section proyectos" id="proyectos">
     <div class="wrap">
       <header class="section__head section__head--split">
@@ -425,7 +423,7 @@
             <h3 class="swap__title">SPACIO²</h3>
             <p class="swap__cat label">Diseño web · Concepto — 2024</p>
             <p class="swap__desc">Diseño web editorial para un proyecto ficticio: SPACIO², una nave de carga autónoma que atraviesa el vacío transportando oxígeno. Un ejercicio de dirección de arte y tipografía donde la forma nace de la función.</p>
-            <a class="swap__link" href="https://iris.it.com/spacio/spacio2.html" target="_blank" rel="noopener">Ver caso <span aria-hidden="true">↗</span></a>
+            <a class="swap__link" href="https://irios.site/spacio/spacio2.html" target="_blank" rel="noopener">Ver caso <span aria-hidden="true">↗</span></a>
           </li>
           <li class="swap__step" data-index="1"
               data-tags="Rebranding,Rediseño web,Modernización,Identidad visual,UX/UI">
@@ -469,7 +467,7 @@
   </section>
 
   <!-- ===================== CASOS DE ESTUDIO (grid masonry) ===================== -->
-  <!-- Proyectos reales de IRIS (años aproximados, ajústalos). Faltan las imágenes en /assets. -->
+  <!-- Proyectos reales de IRIOS (años aproximados, ajústalos). Faltan las imágenes en /assets. -->
   <section class="section trabajo" id="trabajo">
     <div class="wrap">
       <header class="section__head">
@@ -480,7 +478,7 @@
       <div class="cases">
         <!-- REALES (con página pública) -->
         <article class="case case--a">
-          <a class="case__media ph" href="https://iris.it.com/creative_tools.html" target="_blank" rel="noopener" aria-label="Ver caso Creative Tools">
+          <a class="case__media ph" href="https://irios.site/creative_tools.html" target="_blank" rel="noopener" aria-label="Ver caso Creative Tools">
             <img class="case__img" src="./assets/creative-tools-case.webp?v=2" alt="Creative Tools — retrato bajo el agua con desplazamiento digital" width="1000" height="1250" loading="lazy" decoding="async">
             <span class="case__plus" aria-hidden="true">+</span>
           </a>
@@ -503,7 +501,7 @@
         </article>
 
         <article class="case case--d">
-          <a class="case__media ph" href="https://grief.es/" aria-label="GRIEF — match tracker de Iris Studio">
+          <a class="case__media ph" href="https://grief.es/" aria-label="GRIEF — match tracker de Irios Studio">
             <img class="case__img" src="./assets/grief-case.webp?v=2" alt="La app GRIEF mostrando una partida de Valorant con rangos, KDA y señales por jugador" width="1760" height="1320" loading="lazy" decoding="async">
             <span class="case__plus" aria-hidden="true">+</span>
           </a>
@@ -514,7 +512,7 @@
         </article>
 
         <article class="case case--e">
-          <a class="case__media ph" href="https://naviris.site/" aria-label="Naviris — navegador de Iris Studio">
+          <a class="case__media ph" href="https://naviris.site/" aria-label="Naviris — navegador de Irios Studio">
             <img class="case__img" src="./assets/naviris-case.webp" alt="Naviris — la interfaz del navegador troquelada dentro de su marca" width="1760" height="1320" loading="lazy" decoding="async">
             <span class="case__plus" aria-hidden="true">+</span>
           </a>
@@ -525,7 +523,7 @@
         </article>
 
         <article class="case case--g">
-          <a class="case__media ph" href="https://moovin.live/" aria-label="MOOVIN — biblioteca y reproductor de Iris Studio">
+          <a class="case__media ph" href="https://moovin.live/" aria-label="MOOVIN — biblioteca y reproductor de Irios Studio">
             <img class="case__img" src="./assets/moovin-luna.webp" alt="MOOVIN — el logo sobre la luna" width="1200" height="900" loading="lazy" decoding="async">
             <span class="case__plus" aria-hidden="true">+</span>
           </a>
@@ -772,23 +770,22 @@
     <!-- Fondo: PLACEHOLDER de vídeo full-bleed (bookend del hero) -->
     <div class="footer__bg" aria-hidden="true"></div>
     <!--
-      TODO recurso Iris — sustituir .footer__bg por vídeo full-bleed:
+      TODO recurso Irios — sustituir .footer__bg por vídeo full-bleed:
       <video class="footer__video" autoplay loop muted playsinline poster="/assets/footer-poster.jpg">
         <source src="/assets/footer.mp4" type="video/mp4" />
       </video>
       Mismo formato que el hero (mp4 H.264, mudo, loop, cover).
     -->
-    <span class="ph-note" aria-hidden="true">placeholder de vídeo · footer full-bleed (mp4, mudo, loop)</span>
 
     <div class="footer__inner wrap">
       <div class="footer__top">
-        <!-- Caja de consultas → backoffice de IRIS (Cloudflare Worker) -->
+        <!-- Caja de consultas → backoffice de IRIOS (Cloudflare Worker) -->
         <div class="footer__cta">
           <span class="section__label label">[08] — Contacto</span>
           <h2 class="footer__title">Hablemos de lo que<br>estás construyendo.</h2>
           <p class="footer__lead">
             Cuéntanos tu proyecto y te respondemos en menos de 24 h.
-            ¿A la antigua? <a href="mailto:contacto@iris.it.com">contacto@iris.it.com</a>
+            ¿A la antigua? <a href="mailto:contacto@irios.site">contacto@irios.site</a>
           </p>
 
           <form class="contact-form" id="contact-form" novalidate>
@@ -826,22 +823,22 @@
             <span class="footer__coltitle label">Proyectos</span>
             <nav class="footer__links">
               <a href="#" data-corlima role="button">Corlima Tools</a>
-              <a href="https://iris.it.com/creative_tools.html" target="_blank" rel="noopener">Creative Tools</a>
-              <a href="https://iris.it.com/spacio/spacio2.html" target="_blank" rel="noopener">SPACIO²</a>
+              <a href="https://irios.site/creative_tools.html" target="_blank" rel="noopener">Creative Tools</a>
+              <a href="https://irios.site/spacio/spacio2.html" target="_blank" rel="noopener">SPACIO²</a>
             </nav>
           </div>
         </div>
       </div>
 
-      <h2 class="footer__wordmark footer__wordmark--logo"><img src="./assets/iris-logo.svg" alt="IRIS" loading="lazy" /></h2>
+      <h2 class="footer__wordmark footer__wordmark--logo"><img src="./assets/iris-logo.svg" alt="IRIOS" loading="lazy" /></h2>
 
       <div class="footer__bottom">
         <nav class="footer__nav">
-          <a href="https://iris.it.com/aviso-legal.html" target="_blank" rel="noopener">Aviso legal</a>
-          <a href="https://iris.it.com/privacidad.html" target="_blank" rel="noopener">Privacidad</a>
-          <a href="https://iris.it.com/cookies.html" target="_blank" rel="noopener">Cookies</a>
+          <a href="https://irios.site/aviso-legal.html" target="_blank" rel="noopener">Aviso legal</a>
+          <a href="https://irios.site/privacidad.html" target="_blank" rel="noopener">Privacidad</a>
+          <a href="https://irios.site/cookies.html" target="_blank" rel="noopener">Cookies</a>
         </nav>
-        <p class="footer__legal label">© <span id="year">20XX</span> IRIS · Todos los derechos reservados</p>
+        <p class="footer__legal label">© <span id="year">20XX</span> IRIOS · Todos los derechos reservados</p>
       </div>
     </div>
   </footer>
@@ -849,7 +846,7 @@
   </div><!-- /#smooth-content -->
   </div><!-- /#smooth-wrapper -->
 
-  <!-- Modal de acceso privado a Corlima Tools (restaura el gate del IRIS antiguo) -->
+  <!-- Modal de acceso privado a Corlima Tools (restaura el gate del IRIOS antiguo) -->
   <div class="pmodal" id="modalCorlima" role="dialog" aria-modal="true" aria-labelledby="modalCorlimaTitle" aria-hidden="true">
     <div class="pmodal__box">
       <button class="pmodal__close" type="button" data-close-corlima aria-label="Cerrar">&#215;</button>

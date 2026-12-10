@@ -84,7 +84,7 @@ llamar más de una vez: al arrancar y al vincular). Si Naviris no ha entrado con
 su cuenta, devolver `''` y ya: MOOVIN enseña su pantalla de entrada de siempre.
 
 Inyectarla **solo** en la webview de MOOVIN (`esMoovin` en `main.js` y el
-preload ya distinguen moovin.live y iris.it.com/moovin).
+preload ya distinguen moovin.live y irios.site/moovin).
 
 ## Lo que hace MOOVIN con eso
 

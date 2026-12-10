@@ -40,7 +40,7 @@ export default {
       if (!/^[A-Z]{4}$/.test(code)) return new Response('sala invalida', { status: 400 });
       return env.SALA.get(env.SALA.idFromName(code)).fetch(request);
     }
-    return new Response('QUIEBRA server — iris.it.com/quiebra/', { headers: CORS });
+    return new Response('QUIEBRA server — irios.site/quiebra/', { headers: CORS });
   },
 };
 

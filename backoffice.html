@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>IRIS — Backoffice</title>
-<link rel="icon" type="image/svg+xml" href="assets/IRIS_BLANCO.svg">
+<title>IRIOS — Backoffice</title>
+<link rel="icon" type="image/svg+xml" href="assets/iris-favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -182,7 +182,7 @@ td.mono{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 <!-- ============ GATE ============ -->
 <div id="gate">
   <div class="gate-box">
-    <div class="gate-mark"><img src="assets/IRIS_BLANCO.svg" alt="IRIS" style="height:36px;width:auto;display:block;margin:0 auto 12px"><span style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:32px;letter-spacing:.06em;color:#fff;display:block">IRIS</span></div>
+    <div class="gate-mark"><img src="assets/iris-logo.svg" alt="IRIOS" style="height:40px;width:auto;display:block;margin:0 auto 18px"></div>
     <div class="gate-sub">Backoffice · Acceso restringido</div>
     <input type="password" class="gate-input" id="pinInput" maxlength="6" inputmode="numeric" autocomplete="off" placeholder="······">
     <div class="gate-hint">PIN de 6 dígitos</div>
@@ -192,7 +192,7 @@ td.mono{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 <!-- ============ APP ============ -->
 <div id="app">
   <aside>
-    <div class="brand"><b>IRIS<span style="color:var(--red)">.</span></b><span>BACKOFFICE</span></div>
+    <div class="brand"><b>IRIOS<span style="color:var(--red)">.</span></b><span>BACKOFFICE</span></div>
     <nav>
       <button class="nav-btn active" data-view="inbox">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5h13l3.5 7v7H2v-7z"/></svg>
@@ -216,7 +216,7 @@ td.mono{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
       </button>
     </nav>
     <div class="side-foot">
-      IRIS.IT.COM<br>
+      IRIOS.SITE<br>
       Worker <span class="st" id="workerStatus">—</span><br>
       GitHub <span class="st" id="ghStatus">—</span>
     </div>
@@ -244,12 +244,12 @@ td.mono{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
     <!-- ============ REDACTAR ============ -->
     <section class="view" id="view-compose">
       <div class="view-head">
-        <div><div class="eyebrow">Enviar desde hola@iris.it.com</div><h1>Redactar</h1></div>
+        <div><div class="eyebrow">Enviar desde hola@irios.site</div><h1>Redactar</h1></div>
       </div>
       <div style="max-width:620px">
         <div class="field"><label>Para</label><input type="email" id="cTo" placeholder="cliente@dominio.com"></div>
         <div class="field"><label>Asunto</label><input type="text" id="cSubject" placeholder="Asunto del correo"></div>
-        <div class="field"><label>Mensaje</label><textarea id="cBody" rows="9" placeholder="Escribe el mensaje. Se enviará con la firma de IRIS Studio."></textarea></div>
+        <div class="field"><label>Mensaje</label><textarea id="cBody" rows="9" placeholder="Escribe el mensaje. Se enviará con la firma de IRIOS Studio."></textarea></div>
         <button class="btn" id="cSend" onclick="sendMail()">Enviar correo</button>
       </div>
     </section>
@@ -435,7 +435,7 @@ async function loadInbox(silent){
 }
 function renderInbox(){
   const box=$('inboxContent');
-  if(!messages.length){ box.innerHTML='<div class="empty"><div class="eyebrow">Bandeja vacía</div>Cuando un cliente escriba desde el formulario de iris.it.com, aparecerá aquí.</div>'; return; }
+  if(!messages.length){ box.innerHTML='<div class="empty"><div class="eyebrow">Bandeja vacía</div>Cuando un cliente escriba desde el formulario de irios.site, aparecerá aquí.</div>'; return; }
   const list = messages.map(m=>`
     <div class="msg-item ${m.read?'read':''} ${selectedMsg===m.key?'sel':''}" onclick="openMsg('${esc(m.key)}')">
       <div class="from">${m.read?'':'<span class="unread"></span>'}${esc(m.nombre||m.email)}</div>

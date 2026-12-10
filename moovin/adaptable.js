@@ -440,7 +440,7 @@ if (raiz.getAttribute('data-entrada') === 'mando' || TV) {
 
 /* ======================= Parches de cada plataforma ======================= */
 
-/* En la cabecera, la marca IRIS es un enlace a la portada del estudio. En un
+/* En la cabecera, la marca IRIOS es un enlace a la portada del estudio. En un
    navegador eso esta bien: se vuelve con el boton de atras. Dentro de la
    aplicacion del televisor NO hay boton de atras ni barra de direcciones, asi
    que quien llegue ahi con el mando (dos flechas desde la biblioteca) se queda

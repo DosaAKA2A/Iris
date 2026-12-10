@@ -25,13 +25,13 @@ Mugen es **monocromo**: no hay color de acento cromático. Todo es negro casi pu
 
 > Nota: el DOM muestra `rgb(0,0,238)` en muchos `<a>` — es el **azul por defecto de enlaces sin estilar** (artefacto de Framer), NO un acento de diseño. El texto visible real es blanco/gris.
 
-### Mapeo propuesto para tokens de Iris (base = Mugen)
-Mantener la base monocroma. Si Iris quiere **un** acento, introducirlo con MUCHA moderación (un solo color, solo en foco/hover/CTA). Por defecto dejo el sistema en monocromo puro:
+### Mapeo propuesto para tokens de Irios (base = Mugen)
+Mantener la base monocroma. Si Irios quiere **un** acento, introducirlo con MUCHA moderación (un solo color, solo en foco/hover/CTA). Por defecto dejo el sistema en monocromo puro:
 ```
 --bg: #050505 · --surface: #0d0d0d · --card: #1c1c1c
 --line: #363636 · --dim: #545454 · --muted: #b8b8b8 · --text: #ffffff
 --invert-bg: #ffffff · --invert-text: #050505
---accent: (TODO Iris — por defecto = --text, monocromo)
+--accent: (TODO Irios — por defecto = --text, monocromo)
 ```
 
 ---
@@ -59,9 +59,9 @@ Mantener la base monocroma. Si Iris quiere **un** acento, introducirlo con MUCHA
 | Metadatos / listas | 14.5px | 600 | -0.02em | ~1.4 | none |
 | Micro-label (Geist) | 10–12px | 400 | ~0 | — | none/upper |
 
-### Para Iris
+### Para Irios
 - Display + titulares + cuerpo: **Inter** (Google Fonts cubre 400/500/600/700; "Inter Display" es el corte display de Framer — replicable con Inter + tracking negativo apretado, o **Inter Tight**).
-- Micro-labels: **Geist** (o Geist Mono para acentuar el aire técnico) — TODO confirmar con Iris.
+- Micro-labels: **Geist** (o Geist Mono para acentuar el aire técnico) — TODO confirmar con Irios.
 - Fijar body a **peso 600**, no 400, para clonar la densidad.
 
 ---
@@ -70,7 +70,7 @@ Mantener la base monocroma. Si Iris quiere **un** acento, introducirlo con MUCHA
 
 - El hero (`Intro`) tiene **1 `<video>` a pantalla completa**, `autoplay` + `loop` + `muted`, cubriendo toda la sección (~100vh). En Mugen es un **prisma/triángulo 3D girando** en negro con partículas.
 - El **footer** repite el patrón: otro vídeo full-bleed (fluido tipo "liquid metal") + wordmark gigante → **bookend** hero/footer.
-- Ambos vídeos son placeholders a sustituir por recursos de Iris.
+- Ambos vídeos son placeholders a sustituir por recursos de Irios.
   - Formato: `.mp4`, H.264, mudo, en loop. Proporción cover a pantalla (16:9 fuente, recortado). Poster jpg de respaldo.
   - Anotado como `PLACEHOLDER-video-hero.mp4` y `PLACEHOLDER-video-footer.mp4` en la maqueta.
 
@@ -110,14 +110,14 @@ Altura total del documento: ~20.000px (desktop). Feel: mucho aire negro, reveals
 
 ---
 
-## 6. Identidad de Iris (a fijar contigo)
+## 6. Identidad de Irios (a fijar contigo)
 
 | Token | Valor confirmado | Estado |
 |---|---|---|
-| Wordmark | **IRIS** (¿+ segunda palabra tipo "STUDIO"?) | TODO 2ª palabra |
+| Wordmark | **IRIOS** (¿+ segunda palabra tipo "STUDIO"?) | TODO 2ª palabra |
 | Tagline hero | **"Vemos el resultado"** | ✔ |
 | Paleta | base Mugen monocroma | ✔ (¿acento? TODO) |
 | Tipografía | Inter (display) + Geist (labels) | base Mugen ✔ (confirmar) |
-| Qué es Iris | estudio de diseño / SaaS / portfolio | **TODO** |
+| Qué es Irios | estudio de diseño / SaaS / portfolio | **TODO** |
 | Secciones | hero, case studies, servicios, proceso, pricing, testimonios, faq, footer | ✔ (coincide con Mugen) |
 | Vídeos hero/footer | placeholders .mp4 | pendientes de tus recursos |

@@ -13,7 +13,7 @@ export default defineConfig({
     outDir: 'dist',
     emptyOutDir: true,
     // Bundles del home en /app para NO mezclarse con /assets (favicon, logos,
-    // imágenes de proyectos) al desplegar en la raíz del repo (iris.it.com).
+    // imágenes de proyectos) al desplegar en la raíz del repo (irios.site).
     assetsDir: 'app',
   },
 })

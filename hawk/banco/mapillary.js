@@ -57,7 +57,7 @@ async function pedir(url, tipo) {
   for (let intento = 0; ; intento++) {
     let r;
     try {
-      r = await fetch(url, { headers: { 'User-Agent': 'HAWK/1.0 (iris.it.com)' } });
+      r = await fetch(url, { headers: { 'User-Agent': 'HAWK/1.0 (irios.site)' } });
     } catch (e) {
       if (intento >= ESPERA_429.length) throw e;
       await dormir(ESPERA_429[intento]);

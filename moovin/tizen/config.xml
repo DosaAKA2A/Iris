@@ -4,7 +4,7 @@
 
   El paquete NO lleva la interfaz dentro: lleva un arranque (index.html +
   arranque.js) que en cada apertura se descarga la ultima version de
-  iris.it.com/moovin y la monta en este mismo documento. Asi un push al
+  irios.site/moovin y la monta en este mismo documento. Asi un push al
   repositorio llega a la tele sola, sin volver a instalar nada.
 
   No se apunta el widget directamente a la web porque cuando el contenido de
@@ -17,13 +17,13 @@
   queda en el paquete.
 -->
 <widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets"
-        id="http://iris.it.com/moovin" version="1.0.0" viewmodes="maximized">
+        id="http://irios.site/moovin" version="1.0.0" viewmodes="maximized">
 
   <tizen:application id="IRISMOOVIN.MOOVIN" package="IRISMOOVIN" required_version="6.0"/>
 
   <name>MOOVIN</name>
-  <description>La biblioteca de cine y anime de IRIS Studio.</description>
-  <author href="https://iris.it.com" email="studio.iris2026@gmail.com">IRIS Studio</author>
+  <description>La biblioteca de cine y anime de IRIOS Studio.</description>
+  <author href="https://irios.site" email="studio.iris2026@gmail.com">IRIOS Studio</author>
   <icon src="icon.png"/>
   <content src="index.html"/>
 
@@ -49,5 +49,5 @@
                  hwkey-event="enable"/>
 
   <access origin="*" subdomains="true"/>
-  <tizen:allow-navigation>iris.it.com *.workers.dev fonts.googleapis.com fonts.gstatic.com</tizen:allow-navigation>
+  <tizen:allow-navigation>irios.site *.workers.dev fonts.googleapis.com fonts.gstatic.com</tizen:allow-navigation>
 </widget>

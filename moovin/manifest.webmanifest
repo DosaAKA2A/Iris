@@ -2,7 +2,7 @@
   "id": "./",
   "name": "MOOVIN",
   "short_name": "MOOVIN",
-  "description": "La biblioteca de cine y anime de IRIS Studio.",
+  "description": "La biblioteca de cine y anime de IRIOS Studio.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
